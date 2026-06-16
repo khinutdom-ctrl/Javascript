@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let id;
+        let name;
+        let price;
+        let qty;
+        let dis;
+        let total;
+        let pay;
+
+        id=Number(prompt("Enter id:"))
+        name=prompt("Enter Name:")
+        price=Number(prompt("Enter price"))
+        qty=Number(prompt("enter QTY:"))
+
+        if(price<5) dis=2
+        else if(price<10)dis=5
+        else if(price<15)dis=8
+        else if(price<20)dis=10
+        else dis=15
+
+        total=qty*price
+        pay=total-(total*dis/100)
+
+        
+        // document.write("ID = "(id)+"br");
+        // document.write("Name = "(name)+"br");
+        document.write("Price = "(+Price)+"br");
+        document.write("QTY = "(+qty)+"br");
+        document.write("Discout = "(+dis)+"br");
+        document.write("Total = "(+Total)+"br");
+        document.write("Pay = "(+pay)+"br");
+    </script>
+    
+</body>
+</html>

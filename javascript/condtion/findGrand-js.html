@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let score1,score2,score3,score4,score5,total,averrage,grade;
+        score1=parseFloat(prompt('Enter score1:'));
+        score2=parseFloat(prompt('Enter score2:'));
+        score3=parseFloat(prompt('Enter score3:'));
+        score4=parseFloat(prompt('Enter score4:'));
+        score5=parseFloat(prompt('Enter score5:'));
+
+        total=score1+score2+score3+score4+score5;
+        averrage= total / 5;
+
+        if(averrage >= 90){
+            grade='A';
+        }
+        else if(averrage >= 80){
+            grade='B';
+        }
+        else if(averrage >= 70){
+            grade='C';
+        }
+        else if(averrage >= 60){
+            grade='D';
+        }
+        else if(averrage >= 50){
+            grade='E';
+        }
+        else{
+            grade='F';
+        }
+
+        document.write('total score = ' + total +'<br/>');
+        document.write('Average = ' + averrage +'<br/>');
+        document.write('Grade = ' + grade +'<br/>');
+
+    </script>
+</body>
+</html>

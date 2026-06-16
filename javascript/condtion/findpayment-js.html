@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let code,name,qty,price,dis,total,pay;
+        code=Number(prompt('Enter code:'));
+        name=prompt('Enter name:');
+        qty=parseInt(prompt('Enter qautity:'));
+        price=parseInt(prompt('Enter price:'));
+        total=price*qty;
+        if(total <= 10){
+            dis=5;
+            alert('You have Discout 5%');
+        }
+        else if(total <=20){
+            dis=7;
+            alert('You have Discout 7%');
+        }
+        else if(total <= 30){
+            dis=10;
+            alert('You have Discout 10%');
+        }
+        else if(total <=40){
+            dis=13;
+        }
+
+    </script>
+</body>
+</html>

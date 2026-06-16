@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>javascricp</title>
+</head>
+<body>
+    <script>
+        /*let name;
+        name=prompt('input name:');
+        document.write('name : '+ name);
+        
+        let name;
+        let code;
+        let price;
+        let qty;
+        let dis;
+        let total;
+        let pay;
+
+        name=prompt('input name:');
+        code=Number(prompt('input code:'));
+        qty=Number(prompt('input quantity:'))
+        price=Number(prompt('input price: ($)'));
+        dis=Number(prompt('input discout:'));
+
+        total=qty*price;
+        pay=total-(total*dis/100);
+
+        document.write('name : '+ name +'<br/>');
+        document.write('code : '+ code +'<br/>'); 
+        document.write('price : '+ price +'$ '+'or' +(price*4000)  +' រៀល' +'<br/>' );
+        document.write('price : '+ total +'$ '+'or' +(total*4000)  +' រៀល'+'<br/>' );
+        document.write('discout : '+ dis +'%' +'<br/>' );
+        document.write('payment : '+ pay +'$ '+'or' +(pay*4000)  +' រៀល' );*/
+
+        let id;
+        let name,gender;
+        let rate,hour;
+        let position;
+        let salary,total_salary;
+
+        id=Number(prompt('Enter id:'));
+        name=prompt('Enter name:');
+        gender=prompt('Enter gender:');
+        rate=Number(prompt('Enter Rate: ($only)'))
+        hour=Number(prompt('Enter hour:'));
+        position= prompt('enter position:');
+        salary=Number(prompt('Enter salary: ($only)'));
+        
+        total_salary= salary + rate*hour;
+
+        document.write('Id:'+id+'<br/>');
+        document.write('Name:'+name+'<br/>');
+        document.write('Gender:'+gender+'<br/>');
+        document.write('Rate:'+rate +'$' +'<br/>');
+        document.write('hour:'+hour +'<br/>');
+        document.write('position:'+position +'<br/>');
+        document.write('salary:'+salary +'$' +'<br/>');
+        document.write('Total salary:'+total_salary +'$' +'<br/>');
+
+
+    </script>
+</body>
+</html>

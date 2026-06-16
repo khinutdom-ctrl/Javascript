@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container mt-5 w-75 shadow">
+        <form class="w-100 p-5"> 
+            <h1>Enter your score</h1>
+
+            <label for="">Student name</label><br>
+            <input class="fs-5 rounded-3 w-75" type="text" id="name"><br><br>
+
+            <label for="">Html score</label><br>
+            <input class="fs-5 rounded-3 w-75" type="text" id="score1"><br><br>
+             <label for="">CSS score</label><br>
+            <input class="fs-5 rounded-3 w-75" type="text" id="score2"><br><br>
+             <label for="">Bootstrap score</label><br>
+            <input class="fs-5 rounded-3 w-75" type="text" id="score3"><br><br>
+             <label for="">JS score</label><br>
+            <input class="fs-5 rounded-3 w-75" type="text" id="score4"><br><br>
+
+            <div class="d-flex justify-content-start gap-5">
+                <button type="button" onclick="score()" class="rounded-2 p-1 bg-body" >Submit</button>
+                <button type="reset"  class="rounded-2 p-1 bg-body">Reset</button>
+            </div>
+        </form>
+        <table class=" border-1 table table-striped ">
+              <tr>
+                    <th>Name</th>
+                    <th>Html</th>
+                    <th>CSS</th>
+                    <th>Bootstrap</th>
+                    <th>JS</th>
+                    <th>Total</th>
+                    <th>Average</th>
+                    <th>Grade</th>
+              </tr>
+              <tbody id="result">
+                
+              </tbody>
+        </table>
+        <script>
+            function score(){
+                let name=document.getElementById("name").value;
+                let score1=Number(document.getElementById("score1").value);
+                let score2=Number(document.getElementById("score2").value);
+                let score3=Number(document.getElementById("score3").value);
+                let score4=Number(document.getElementById("score4").value);
+
+                let Total=score1+score2+score3+score4;
+                let avg=Total/4;
+                let grade;
+                if(avg >=90){
+                    grade="A";
+                }
+                else if(avg>=80){
+                    grade="B";
+                }
+                 else if(avg>=70){
+                    grade="C";
+                 }
+                 else if(avg>=60){
+                    grade="D";
+                }
+                 else if(avg>=50){
+                    grade="E";
+                }
+                else{
+                    grade="F";
+                }
+                document.getElementById("result").innerHTML += `
+                <tr>
+                    <td>${name}</td>
+                    <td>${score1}</td>
+                    <td>${score2}</td>
+                    <td>${score3}</td>
+                    <td>${score4}</td>
+                    <td>${Total}</td>
+                    <td>${avg}</td>
+                    <td>${grade}</td>
+
+                </tr>
+            ` 
+            }
+           
+        </script>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

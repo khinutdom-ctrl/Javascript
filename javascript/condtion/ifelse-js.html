@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       /* let a,b;
+
+        a=Number(prompt('Enter a :'));
+        b=Number(prompt('Enter b :'));
+
+        if(a>b){
+            document.write('A is bigger than B ');
+        }
+        else if(a<b){
+            document.write('A is smaller than B');
+        }
+        else {
+            document.write('A is Equal B');
+        }*/
+
+        let username,email,password;
+        username=prompt('Enter user name : ');
+        if(username === "dara"){
+            email=prompt('Enter email : ');
+            if(email==='dara@gmail.com'){
+                password=Number(prompt('Enter password : '));
+                if(password=== 1234 ){
+                    alert('Login Successfully ✅')
+                }
+                else{
+                    alert('password was wrong❌')
+                }
+            }
+            else{
+                alert('email was wrong ❌')
+            }
+        }
+        else{
+            alert('Username was wrong❌')
+        }
+        document.write("Username : " + username +'<br/>');
+        document.write("Email : " + email +'<br/>');
+        document.write("password : " + password +'<br/>');
+
+    </script>
+</body>
+</html>
